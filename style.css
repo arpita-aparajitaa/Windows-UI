@@ -1,0 +1,301 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html,
+body {
+     height: 100%;
+     width: 100%;
+}
+main{
+     height: 100%;
+     width: 100%;
+}
+
+.window{
+     height: 100%;
+     width: 100%;
+     position: relative;
+     overflow: hidden;
+}
+.window img{
+     height: 100%;
+     width: 100%;
+     object-fit: cover;
+     object-position: center;
+}
+.apps{
+     height: 40px;
+     width: 40px;
+     position: absolute;
+     top: 20px;
+     left: 20px;
+     display: flex;
+     gap: 15px;
+     flex-direction: column;
+}
+.apps img:hover{
+     transform: scale(1.1);
+     cursor: pointer;
+}
+.apps span{
+     color: white;
+     font-size: 13px;
+     font-weight: 400;
+}
+.bottom{
+     height: 60px;
+     width: 100%;
+     /* background-color: rgba(45, 37, 37, 0.821); */
+     background-color: #11446627;
+     backdrop-filter: blur(15px);
+     position: absolute;
+     bottom: 0;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+
+.bottom .taskbar{
+     height: 100%;
+     width: 100%;
+     position: fixed;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 13px;
+}
+ .cloud{
+     display: flex;
+     align-items: center;
+     justify-content: flex-start;
+     gap: 10px;
+     position: absolute;
+     left: 15px;
+} 
+ .cloud i{
+     color: white;
+     font-size: 25px;
+     cursor: pointer;
+}
+
+.cloud h3{
+     color: white;
+     font-weight: 400;
+     font-size: 13px;
+}
+.start-btn i{
+    font-size: 30px;
+    color: #5fcbfd;
+    cursor: pointer;
+}
+.start-btn:hover{
+     transform: scale(1.1);
+     cursor: pointer;
+}
+.start-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transform: scale(1.05);
+    border-radius: 5px;
+    cursor: pointer;
+}
+.recent-apps{
+     flex-wrap: wrap;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     position: relative;
+     right: 10px;
+}
+
+.start-menu h4{
+     color: white;
+     font-size: 13px;
+     font-weight: 400;
+     text-align: center;
+}
+.start-menu h4:hover{
+     background-color: rgba(255, 255, 255, 0.1);
+     border-radius: 8px;
+     cursor: pointer;
+}
+.start-menu{   
+     width: 700px;
+     height: 550px;
+     background:linear-gradient(120deg,#051c3f, #05224dbe,#051c3f);  
+     backdrop-filter: blur(15px);
+     position: absolute;
+     left: 50%;
+     bottom: 90px;
+     z-index: 10;
+     transform: translateX(-50%);
+     border-radius: 8px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.489);
+     display: none;
+}
+.start-menu h4{
+     color: white;
+     font-size: 18px;
+     font-weight: 600;
+     padding: 15px 20px;
+}
+.start-menu img{
+     height: 40px;
+     width: 40px;
+     object-fit: cover;
+}
+.start-menu ul{
+     list-style: none;
+     padding: 10px 0;
+}
+.start-menu li{
+     display: flex;
+     align-items: center;
+     color: white;
+     font-size: 14px;
+     padding: 10px 20px;
+     gap: 10px;
+     cursor: pointer;
+}
+.start-menu li:hover{
+     background-color: rgba(255, 255, 255, 0.1);
+     border-radius: 8px;
+}
+.search-bar{
+     position: relative;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+.search-bar i{
+     font-size: 20px;
+     position: absolute;
+     left: 10px;
+     top: 20%;
+     color: white;
+}
+.search-bar input{
+     height: 35px;
+     width: 200px;
+     color: white;
+     border-radius: 20px;
+     border: 1px solid #837878d5;
+     background-color: transparent;
+     font-weight: 600;
+     outline: none;
+     padding-left: 35px;
+     font-size: 14px;
+ }
+ .search-bar input::placeholder{
+     color: #dcd6d6;
+     font-weight: 400;
+     font-size: 14px;
+} 
+ .right-icons{
+     display: flex;
+     align-items: center;
+     justify-content:center;
+     color: white;
+     gap: 8px;
+     position: absolute;
+     right: 15px;
+} 
+.up-arrow i{
+     font-size: 20px;
+     color: white;
+     cursor: pointer;
+     padding: 15px 5px;
+}
+.text,.time,.cloud{
+     padding: 10px 6px;
+     border-radius: 6px;
+     transition: all 0.3s ease;
+     cursor: pointer;
+}
+.up-arrow i:hover,.text:hover,.time:hover,.cloud:hover{
+     background-color: rgba(255, 255, 255, 0.077);
+    backdrop-filter: blur(10px);
+    border-radius: 5px;
+     cursor: pointer;
+}
+.trio{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 10px 12px;
+     border-radius: 6px;
+     gap: 6px;
+}
+.group:hover{
+     background-color: rgba(255, 255, 255, 0.077);
+    backdrop-filter: blur(10px);
+    border-radius: 5px;
+     cursor: pointer;
+}
+ .right-icons h4{
+     color: white;
+     font-size: 13px;
+     font-weight: 400;
+     text-align: center;
+}
+.icons{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     position: relative;
+     right: 10px;
+
+}
+.icons img{
+     height: 45px;
+     width: 45px;
+     object-fit: cover;
+     background-position: center;
+     padding: 8px;
+     transition: all 0.3s ease;
+     cursor: pointer;
+
+} 
+.icons img:hover{
+     background-color: rgba(255, 255, 255, 0.077);
+    backdrop-filter: blur(10px);
+    border-radius: 5px;
+     cursor: pointer;
+}
+.context-menu{
+     width: 200px;
+     /* background-color: rgba(32, 29, 29, 0.842); */
+     background:linear-gradient(120deg,#051c3f, #05224dbe,#051c3f);  
+     backdrop-filter: blur(15px);
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     list-style: none;
+     padding: 10px 0;
+     border-radius: 8px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+     display: none;
+}
+.context-menu i{
+     font-size: 18px;
+     color:white;
+}
+.context-menu li{
+     padding: 10px 20px;
+     color: white;
+     font-size: 14px;
+     cursor: pointer;
+     display: flex;
+     align-items: center;
+     gap: 10px;
+}
+.context-menu li:hover{
+     background-color: rgba(255, 255, 255, 0.1);
+}
